@@ -1,0 +1,32 @@
+// ============================================
+// _mixins.scss
+// ============================================
+@import 'variables';
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-col($gap: 0) {
+  display: flex;
+  flex-direction: column;
+  @if $gap > 0 { gap: #{$gap}px; }
+}
+
+@mixin section-pad($v: 90px) {
+  padding: #{$v} 0;
+}
+
+@mixin card-base {
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: $radius-lg;
+}
+
+@mixin text-body {
+  font-size: 14px;
+  color: $text-muted;
+  line-height: 1.8;
+}
